@@ -6,6 +6,7 @@ Actual-*
 !actual-server.ts
 **/xcuserdata/*
 export-2020-01-10.csv
+actual-data
 
 # MacOS
 .DS_Store
